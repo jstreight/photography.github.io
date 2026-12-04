@@ -10,12 +10,12 @@
     /* COLORS */
     --primary:#0094b2;
     --secondary:#babab9;
-    --tertiary:#f1eeee;
+    --tertiary:#191919;
     --tertiary-opacity:#00000094;
     --quaternary:#484848;
 
     /* FONTS */
-    --main-font-color:#030303;
+    --main-font-color:#868484;
     --main:"Castoro Titling", serif;
     --second:"WindSong", serif;
     --third:"Arial", serif;  
@@ -189,11 +189,14 @@ h1{
 
 .profile-img{
     position: absolute;
+    right:0;
+    justify-content: center;
     aspect-ratio: 1/1;
-    margin:0;
+    border-radius: 3vw;
+    margin:5vw;
     padding:0;
-    width: 100%;
-    height:fit-content;
+    height:20vh;
+    width:20vw;
     z-index: 0;
 }
 
