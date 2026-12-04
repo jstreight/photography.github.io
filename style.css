@@ -196,7 +196,7 @@ h1{
     margin:5vw;
     padding:0;
     height:20vh;
-    width:20vw;
+    width:20vh;
     z-index: 0;
 }
 
@@ -220,6 +220,7 @@ h1{
 }
 
 .profile-details{
+    border-radius: 2vw;
     width:100%;
     height:fit-content;
     padding:2vw;
