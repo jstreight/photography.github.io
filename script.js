@@ -59,14 +59,14 @@ function openOverlay2(pic) {
 
 images.forEach((img, index)=> {
     img.addEventListener('click', () => {
-        openOverlay(`images/ocean/${index}.png`)
+        openOverlay(`images/kananaskis/${index}.jpg`)
         right.addEventListener('click', () => {
             index ++
-            openOverlay(`images/ocean/${index}.png`)
+            openOverlay(`images/kananaskis/${index}.jpg`)
         });
         left.addEventListener('click', () => {
             index --
-            openOverlay(`images/ocean/${index}.png`)
+            openOverlay(`images/kananaskis/${index}.jpg`)
         });
     });
 });
