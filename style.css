@@ -193,11 +193,12 @@ h1{
     justify-content: center;
     aspect-ratio: 1/1;
     border-radius: 3vw;
-    margin:5vw;
+    margin:8vw 5vw;
     padding:0;
     height:20vh;
     width:20vh;
     z-index: 0;
+    animation: fadeup 4s forwards;
 }
 
 .profile-quote{
@@ -355,19 +356,7 @@ h1{
     left:0;
 }
 
-.gallery{
-    display: grid;
-    gap:1vw;
-    grid-template-columns: repeat(auto-fill, minmax(fit-content, 1fr));
-}
 
-.gallery2{
-    display: grid;
-    gap:0vw;
-    grid-template-columns: repeat(auto-fill, minmax(30%, 1fr));
-    margin:8vw 2vw;
-    height:fit-content;
-}
 
 .image-title2{
     position: absolute;
@@ -446,7 +435,7 @@ h1{
 .gallery3{
     display: grid;
     gap:0vw;
-    grid-template-columns: repeat(auto-fill, minmax(30%, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(50%, 1fr));
     margin:2vw 2vw;
     height:fit-content;
 }
