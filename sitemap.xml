@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+   <url>
+      <loc>https://www.streightphotos.ca/</loc>
+      <lastmod>2026-12-04</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.8</priority>
+   </url>
+   <url>
+      <loc>https://www.streightphotos.ca/alpineadventures.html</loc>
+      <lastmod>2026-12-04</lastmod>
+      <priority>0.7</priority>
+      <changefreq>weekly</changefreq>
+   </url>
+   <url>
+      <loc>https://www.streightphotos.ca/usa.html</loc>
+      <lastmod>2026-12-04</lastmod>
+      <priority>0.2</priority>
+      <changefreq>weekly</changefreq>
+   </url>
+   <url>
+      <loc>https://www.streightphotos.ca/newzealand.html</loc>
+      <lastmod>2026-12-04</lastmod>
+      <priority>0.3</priority>
+      <changefreq>weekly</changefreq>
+   </url>
+   <url>
+      <loc>https://www.streightphotos.ca/about.html</loc>
+      <lastmod>2026-12-04</lastmod>
+      <priority>0.2</priority>
+      <changefreq>yearly</changefreq>
+   </url>
+</urlset>
